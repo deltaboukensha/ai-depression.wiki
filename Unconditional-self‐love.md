@@ -12,7 +12,7 @@ When I was at my lowest, I stayed in bed, trapped in a cycle of negative thought
 
 But then I remembered: there was a time in my life when I felt good—a time when I had much less than I do now, yet I felt happy. That realization made me question: If life is temporary, how do I actually want to spend it? And the answer was simple: I want to feel good (not depressed)
 
-So I began researching what it means to "feel good"—where energy and motivation come from. Through talking to people online (especially on Omegle), I discovered what seems to be the best answer: unconditional self-love.
+So I began researching what it means to "feel good"—where energy and motivation come from. Through talking to people online (especially on Omegle), I discovered what seems to be the best answer for me: "unconditional self-love".
 
 Unconditional self-love is a kind of mental hack. It’s based on the idea that emotions are entirely internal and subjective—they are under our control. When something happens, you are the one attaching emotions to it. When you replay a memory, you choose how to feel about it. Emotions are like cards—you decide which ones to play in response to a situation. You can choose to feel nothing, sadness, anger, love, or fear. And when you reflect on your mistakes, you should choose forgiveness and love.
 
