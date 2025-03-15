@@ -10,7 +10,7 @@ As I grew older, the bar for success kept rising. No matter how much I achieved,
 
 When I was at my lowest, I stayed in bed, trapped in a cycle of negative thoughts. I kept replaying my failures and traumatic experiences over and over, sinking deeper into despair. I felt drained for no apparent reason, until eventually, I became completely bedridden—refusing to move, to try, or to care. I didn’t see the point in anything. I feared starting over because I had learned that anything I built could be lost in an instant. Everything is temporary—money, relationships, friendships. Everything ends eventually.
 
-But then I remembered: there was a time in my life when I felt good—a time when I had much less than I do now, yet I felt happy. That realization made me question: If life is temporary, how do I actually want to spend it? And the answer was simple: I want to feel good.
+But then I remembered: there was a time in my life when I felt good—a time when I had much less than I do now, yet I felt happy. That realization made me question: If life is temporary, how do I actually want to spend it? And the answer was simple: I want to feel good (not depressed)
 
 So I began researching what it means to "feel good"—where energy and motivation come from. Through talking to people online (especially on Omegle), I discovered what seems to be the best answer: unconditional self-love.
 
