@@ -1,0 +1,1 @@
+Depression is your minds natural response to failures in your life. The general idea is for your mind to pause all actions in your life and just lie down in bed and think about what you are doing wrong in life.
