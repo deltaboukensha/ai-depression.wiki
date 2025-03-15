@@ -1,4 +1,4 @@
-This idea was given to me by a stranger on the internet (Omegle, thanks 🙏 :two_hearts: )
+This idea was given to me by a stranger on the internet (Omegle, thanks :pray: :two_hearts: )
 
 I was deeply depressed after stupidly losing a lot of money in crypto. My negativity and self-doubt led to the breakdown of my relationships—I lost both my girlfriend and my best friend. I became isolated, stuck in bed, trying to process my emotions. In my loneliness, I started talking to strangers online. For reasons I didn’t fully understand at the time, social connection with strangers became important to me on a subconscious level.
 
