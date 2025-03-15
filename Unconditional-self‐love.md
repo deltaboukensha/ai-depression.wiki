@@ -22,4 +22,4 @@ Looking back, I realized that the things that have always energized me were thin
 
 That’s when I understood: love is both the fuel and the goal of life. Without love, we stop.
 
-If you focus your life on love, you will feel the energy within yourself. If you focus on a lack of love, you will drain your own energy and sink into depression. So go back—return to the things you once loved, no matter how irrational, stupid, or childish they may seem. Allow yourself to feel love again <3
+If you focus your life on love, you will feel the energy within yourself. If you focus on a lack of love, you will drain your own energy and sink into depression. So go back—return to the things you once loved, no matter how irrational, stupid, or childish they may seem. Allow yourself to feel love again :mending_heart: 
